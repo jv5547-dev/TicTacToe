@@ -17,8 +17,8 @@ class  TicTackToe {
             computerSymbol = 'O';
             isHumanTurn = true;
         } else {
-            humanSymbol = 'X';
-            computerSymbol = 'O';
+            humanSymbol = 'O';
+            computerSymbol = 'X';
             isHumanTurn = false;
         }
 
@@ -29,10 +29,10 @@ class  TicTackToe {
         + "\nCOMPUTER: " + computerSymbol
         );
     if(isHumanTurn==true){
-        System.out.println("HUMAN'S TURN FIRST: ");
+        System.out.println("PLAYER 1 : HUMAN\nPLAYER 2 : COMPUTER");
     }
     else {
-        System.out.println("COMPUTER'S TURN FIRST: ");
+        System.out.println("PLAYER 1 : COMPUTER\nPLAYER 2 : HUMAN");
     }
     }
 }
